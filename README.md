@@ -80,6 +80,12 @@ For complete Windows instructions, Google Drive troubleshooting, and an explanat
 
 Cloudflare Pages hosts the public website. Pushing an approved commit to the connected `main` branch triggers a new production build and deployment. Local edits do not change the live website until they are committed and pushed to GitHub and the Cloudflare deployment succeeds.
 
+## Social Sharing
+
+English and Spanish pages include localized Open Graph and Twitter/X metadata with matching 1200-by-630 preview images. The source photograph and DGT logo remain unchanged; [`scripts/generate-social-previews.ps1`](./scripts/generate-social-previews.ps1) reproducibly applies the layout, tint, typography, and localized copy.
+
+After changing the preview copy or imagery, regenerate both assets, deploy the site, and use the [LinkedIn Post Inspector](https://www.linkedin.com/post-inspector/) to refresh LinkedIn's cached preview.
+
 ## Resume Maintenance
 
 The maintained LaTeX sources are [`resume/Daniel-Gregorio-Torres-Resume.tex`](./resume/Daniel-Gregorio-Torres-Resume.tex) for English and [`resume/Daniel-Gregorio-Torres-Resume-ES.tex`](./resume/Daniel-Gregorio-Torres-Resume-ES.tex) for Spanish. After generating either PDF, its repository copy and public download must remain identical:

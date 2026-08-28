@@ -3,8 +3,8 @@ export type Locale = 'en' | 'es';
 export const translations = {
   en: {
     meta: {
-      title: 'Daniel Gregorio-Torres | IT Support Specialist & Systems Developer',
-      description: 'IT-focused portfolio for Daniel Gregorio-Torres, featuring systems work, web apps, automation, homelab projects, and professional case studies.',
+      title: 'Daniel Gregorio-Torres — IT Support Specialist & Systems Developer',
+      description: 'IT Support meets Systems Development — practical internal tools, automations, and web apps built to last.',
     },
     skipToContent: 'Skip to main content',
     header: {
@@ -144,8 +144,8 @@ export const translations = {
   },
   es: {
     meta: {
-      title: 'Daniel Gregorio-Torres | Especialista en soporte de TI y desarrollador de sistemas',
-      description: 'Portafolio profesional de Daniel Gregorio-Torres con experiencia en sistemas, aplicaciones web, automatización, laboratorio doméstico y proyectos técnicos.',
+      title: 'Daniel Gregorio-Torres — Especialista en soporte de TI y desarrollador de sistemas',
+      description: 'Soporte de TI y desarrollo de sistemas — herramientas internas, automatizaciones y aplicaciones web prácticas, creadas para durar.',
     },
     skipToContent: 'Saltar al contenido principal',
     header: {

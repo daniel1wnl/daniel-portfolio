@@ -53,9 +53,9 @@ This checklist tracks the final repository, content, security, metadata, and rel
 - [x] Update the page title to use `IT Support Specialist` consistently.
 - [x] Add canonical URLs for both language versions.
 - [x] Add localized Open Graph title, description, URL, type, and locale metadata.
-- [ ] Add an Open Graph preview image. Deferred until the portfolio is featured or actively shared on social platforms.
+- [x] Add localized Open Graph preview images for LinkedIn and other social platforms.
 - [x] Add Twitter/X card metadata.
-- [ ] Create a minimal 1200-by-630 social preview image for LinkedIn and other platforms. Deferred for now.
+- [x] Create minimal 1200-by-630 English and Spanish social preview images.
 - [ ] Test the deployed URL with social-sharing preview tools after adding the preview image.
 
 ## Asset Cleanup

@@ -21,6 +21,9 @@ const canonicalUrl = new URL(canonicalPath, Astro.site ?? Astro.url.origin);
 const englishUrl = new URL('/', Astro.site ?? Astro.url.origin);
 const spanishUrl = new URL('/es/', Astro.site ?? Astro.url.origin);
 const openGraphLocale = locale === 'es' ? 'es_ES' : 'en_US';
+const alternateOpenGraphLocale = locale === 'es' ? 'en_US' : 'es_ES';
+const socialImagePath = locale === 'es' ? '/images/social-preview-es.jpg' : '/images/social-preview-en.jpg';
+const socialImageUrl = new URL(socialImagePath, Astro.site ?? Astro.url.origin);
 const t = getTranslations(locale);
 ---
 
@@ -43,9 +46,18 @@ const t = getTranslations(locale);
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalUrl} />
     <meta property="og:locale" content={openGraphLocale} />
+    <meta property="og:locale:alternate" content={alternateOpenGraphLocale} />
     <meta property="og:site_name" content="Daniel Gregorio-Torres" />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:image" content={socialImageUrl} />
+    <meta property="og:image:secure_url" content={socialImageUrl} />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={title} />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
+    <meta name="twitter:image" content={socialImageUrl} />
+    <meta name="twitter:image:alt" content={title} />
     <meta name="twitter:description" content={description} />
   </head>
   <body class="min-h-screen flex flex-col bg-zinc-50 text-zinc-900">
