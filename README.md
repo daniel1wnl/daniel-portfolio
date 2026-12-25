@@ -82,7 +82,7 @@ Cloudflare Pages hosts the public website. Pushing an approved commit to the con
 
 ## Social Sharing
 
-English and Spanish pages include localized Open Graph and Twitter/X metadata with matching 1200-by-630 preview images. The source photograph and DGT logo remain unchanged; [`scripts/generate-social-previews.ps1`](./scripts/generate-social-previews.ps1) reproducibly applies the layout, tint, typography, and localized copy.
+English and Spanish pages include localized Open Graph and Twitter/X metadata with matching 1200-by-630 preview images. The previews use the source photograph and the dark-background DGT logo (`public/brand/dgt-logo-dark-bg.png`); [`scripts/generate-social-previews.ps1`](./scripts/generate-social-previews.ps1) reproducibly applies the layout, tint, typography, and localized copy.
 
 After changing the preview copy or imagery, regenerate both assets, deploy the site, and use the [LinkedIn Post Inspector](https://www.linkedin.com/post-inspector/) to refresh LinkedIn's cached preview.
 

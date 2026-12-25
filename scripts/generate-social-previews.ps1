@@ -8,7 +8,7 @@ $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.Drawing
 
 $sourceImagePath = Join-Path $RepositoryRoot 'public\images\portland-hero.jpg'
-$logoPath = Join-Path $RepositoryRoot 'public\brand\dgt-logo.png'
+$logoPath = Join-Path $RepositoryRoot 'public\brand\dgt-logo-dark-bg.png'
 $outputDirectory = Join-Path $RepositoryRoot 'public\images'
 $canvasWidth = 1200
 $canvasHeight = 630
@@ -88,18 +88,8 @@ function New-SocialPreview {
         $graphics.FillRectangle($redAccentBrush, 70, 62, 7, 506)
         $redAccentBrush.Dispose()
 
-        $logoColorMatrix = [System.Drawing.Imaging.ColorMatrix]::new()
-        $logoColorMatrix.Matrix00 = 0
-        $logoColorMatrix.Matrix11 = 0
-        $logoColorMatrix.Matrix22 = 0
-        $logoColorMatrix.Matrix40 = 1
-        $logoColorMatrix.Matrix41 = 1
-        $logoColorMatrix.Matrix42 = 1
-        $logoAttributes = [System.Drawing.Imaging.ImageAttributes]::new()
-        $logoAttributes.SetColorMatrix($logoColorMatrix)
-        $logoDestination = [System.Drawing.Rectangle]::new(104, 70, 250, 55)
-        $graphics.DrawImage($logo, $logoDestination, 0, 0, $logo.Width, $logo.Height, [System.Drawing.GraphicsUnit]::Pixel, $logoAttributes)
-        $logoAttributes.Dispose()
+        $logoDestination = [System.Drawing.Rectangle]::new(104, 70, 254, 55)
+        $graphics.DrawImage($logo, $logoDestination, 0, 0, $logo.Width, $logo.Height, [System.Drawing.GraphicsUnit]::Pixel)
 
         $whiteBrush = [System.Drawing.SolidBrush]::new([System.Drawing.Color]::White)
         $mutedBrush = [System.Drawing.SolidBrush]::new([System.Drawing.Color]::FromArgb(220, 228, 228, 231))

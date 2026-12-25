@@ -60,8 +60,8 @@ This checklist tracks the final repository, content, security, metadata, and rel
 
 ## Asset Cleanup
 
-- [x] Remove or replace the unused default Astro `favicon.svg`.
-- [x] Confirm `favicon.ico`, `favicon.png`, and the Apple touch icon all use the current black D branding.
+- [x] Replace the unused default Astro `favicon.svg` with the D icon.
+- [x] Confirm `favicon.ico`, `favicon.png`, and the Apple touch icon all use the current white D on dark tile branding.
 - [x] Confirm the navigation logo remains sharp and readable at desktop and mobile sizes.
 
 ## Final Quality Assurance
